@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Page Lens</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="header">
+    <h1>Page Lens</h1>
+  </header>
+
+  <div id="status" class="status"></div>
+
+  <section id="stats" class="stats hidden">
+    <div class="stat-row"><span>Слов:</span><b id="stat-words">—</b></div>
+    <div class="stat-row"><span>Время чтения:</span><b id="stat-time">—</b></div>
+    <div class="stat-row"><span>Заголовков:</span><b id="stat-headings">—</b></div>
+    <div class="stat-row"><span>Ссылок:</span><b id="stat-links">—</b></div>
+    <div class="stat-row"><span>Внешних ссылок:</span><b id="stat-external">—</b></div>
+    <div class="stat-row"><span>Картинок без alt:</span><b id="stat-noalt">—</b></div>
+  </section>
+
+  <section id="controls" class="controls hidden">
+    <button id="toggle-widget" class="btn">Скрыть виджет на странице</button>
+    <label class="toggle-row">
+      <input type="checkbox" id="cb-headings">
+      Подсветить заголовки (H1-H3)
+    </label>
+    <label class="toggle-row">
+      <input type="checkbox" id="cb-noalt">
+      Подсветить img без alt
+    </label>
+  </section>
+
+  <section class="notes">
+    <h2>Заметки по доменам</h2>
+    <div id="notes-list" class="notes-list"></div>
+  </section>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
